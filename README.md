@@ -5,7 +5,7 @@ Ce projet versionne un miniscript shell (`monitor.sh`) pour afficher des informa
 
 ## Fonctionnalités
 
-* Utilisation CPU
+* Utilisation CPU (Mis à jour dans RAM)
 
 * Utilisation RAM
 
