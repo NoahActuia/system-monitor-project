@@ -9,5 +9,5 @@ Ce projet versionne un miniscript shell (`monitor.sh`) pour afficher des informa
 
 * Utilisation RAM
 
-* Espace Disque
+* Espace Disque (Implémentée)
 
