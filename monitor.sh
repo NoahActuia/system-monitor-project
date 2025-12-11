@@ -21,3 +21,8 @@ echo "\n--- Utilisation RAM ---"
 # Cela affichera une valeur incorrecte.
 free -m | awk 'NR==2{print "Utilisée (BUGGED):", $5 "MB", "Totale:", $2 "MB"}'
 
+# Fonctionnalité: Espace Disque
+echo "\n--- Espace Disque ---"
+# Affiche l'utilisation du disque racine
+df -h / | awk 'NR==2{print "Espace utilisé: " $5 " (" $4 " restant)"}'
+

@@ -7,5 +7,5 @@ Ce projet versionne un miniscript shell (`monitor.sh`) pour afficher des informa
 
 * Utilisation CPU (Implémentée)
 * Utilisation RAM (Implémentée)
-* Espace Disque
+* Espace Disque (Implémentée)
 
